@@ -26,6 +26,10 @@ if (!process.env.TASK_PAGE_SIZE) {
   throw new Error("TASK_PAGE_SIZE is not defined in environment variables.");
 }
 
+if (!process.env.CORS_ORIGINS) {
+  throw new Error("CORS_ORIGINS is not defined in environment variables.");
+}
+
 const config = {
   SERVER_PORT: process.env.SERVER_PORT,
   MONGO_URI: process.env.MONGO_URI,
@@ -33,6 +37,7 @@ const config = {
   REFRESH_TOKEN_SECRET: process.env.REFRESH_TOKEN_SECRET,
 
   TASK_PAGE_SIZE: process.env.TASK_PAGE_SIZE,
+  CORS_ORIGINS: process.env.CORS_ORIGINS,
 };
 
 export default config;
