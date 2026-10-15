@@ -1,4 +1,4 @@
-# Task Tracker ([Live Link](https://task-trackerweb.netlify.app))
+# Task Tracker
 
 A full-stack task management application built with React and Node.js.
 
